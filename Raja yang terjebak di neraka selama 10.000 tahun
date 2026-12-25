@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ren Kurogane - Raja Neraka Tengil</title>
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:#0f0a14;color:#fff}
+header{text-align:center;padding:40px 20px;background:linear-gradient(#2a0a0a,#0f0a14)}
+h1{color:#ff3b3b;font-size:42px;margin:0}
+h2{color:#ffd166}
+.cover{width:100%;max-width:900px;border-radius:16px;margin-top:20px}
+section{max-width:900px;margin:auto;padding:24px}
+.card{background:#1c1426;padding:18px;border-radius:14px;margin:12px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+a{color:#ffd166}
+button{background:#ff3b3b;color:white;border:0;padding:12px 20px;border-radius:999px;font-weight:bold}
+footer{text-align:center;padding:30px;opacity:.7}
+</style>
+</head>
+<body>
+<header>
+<h1>REN KUROGANE</h1>
+<p>Raja Neraka Paling Tengil • Licik • Pelawak • Serius Paling Serius</p>
+<img class="cover" src="cover.jpg" alt="Foto Keluarga Kurogane">
+<p><i>Ganti cover.jpg dengan foto keluarga yang tadi kita buat</i></p>
+<button onclick="document.getElementById('bab').scrollIntoView()">Baca Cerita</button>
+</header>
+
+<section>
+<h2>Sinopsis</h2>
+<div class="card">
+Ren diculik ke neraka 10.000 tahun, memakan 11 Archduke, jadi Raja Neraka, lalu pulang ke Bumi.
+Dia menikahi Saintess Gaia Aira, pura-pura lemah lawan Dewa Malaikat Raphael, menyegel Demon God Azathor di tubuhnya,
+punya anak Rai dan Runa, dan akhirnya memaafkan Elias, Penulis Sistem Gaia yang menculiknya.
+Ini bukan cerita soal jadi terkuat. Ini cerita soal pulang dan makan Indomie bareng keluarga.
+</div>
+
+<h2>Karakter Utama</h2>
+<div class="grid">
+<div class="card"><b>Ren Kurogane</b><br>Raja Neraka tengil, penjara Azathor</div>
+<div class="card"><b>Aira Seraphine</b><br>Saintess Gaia, istri Ren</div>
+<div class="card"><b>Rai Kurogane</b><br>Anak Ren, penyegel, suami Yuki</div>
+<div class="card"><b>Runa Kurogane</b><br>Anak Ren, penyembuh, istri Elio</div>
+<div class="card"><b>Azathor</b><br>Demon God yang ketagihan Indomie</div>
+<div class="card"><b>Elias</b><br>Penulis Sistem Gaia, admin capek 10.000 tahun</div>
+</div>
+
+<h2 id="bab">Daftar Bab</h2>
+<div class="card"><b>Season 1</b><br>Bab 1-45: Ren pulang, lawan Luciferion, nikah sama Aira</div>
+<div class="card"><b>Season 2</b><br>Bab 46-50: Ren pura-pura lemah lawan Raphael, Aira hamil</div>
+<div class="card"><b>Season 3</b><br>Bab 51-100: Azathor disegel, Rai & Runa dewasa, Elias pensiun, tamat bahagia</div>
+
+<div class="card">
+<b>Bab Favorit:</b><br>
+- Bab 47: Ren Pura-Pura Lemah 1 Bab Penuh<br>
+- Bab 54: Menyegel Dewa Iblis<br>
+- Bab 63: Ren nanya Rai udah ada cewek yang disukai belum?<br>
+- Bab 71: Ren Pingsan 3 Hari<br>
+- Bab 85: Rai Menikah<br>
+- Bab 100: Tamat - Keluarga Kurogane
+</div>
+</section>
+<footer>Warung Indomie Raja Neraka • Makan Enak • Cerita Hangat • Keluarga Kurogane</footer>
+</body>
+</html>
